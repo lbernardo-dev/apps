@@ -387,3 +387,190 @@ export const vitalsBudApp: AppItem = {
   },
   followEnabled: true,
 };
+
+const lumaShelfPrivacy: LegalPage = {
+  title: "Política de privacidad de LumaShelf",
+  title_en: "LumaShelf Privacy Policy",
+  updatedAt: "2026-12-01",
+  body: [
+    "LumaShelf ayuda a revisar y organizar elementos de la fototeca de Apple. Esta política describe los datos que trata la app y los servicios que se activan al usarla.",
+    "## 1. Responsable y contacto",
+    "El responsable es Lester Romero Bernardo (RomeroDev), Valencia, España. Contacto de privacidad y soporte: romerodev.app@gmail.com.",
+    "## 2. Fotos y vídeos",
+    "LumaShelf solicita acceso a Fotos cuando eliges usar la fototeca. El acceso puede ser limitado y puede revocarse en Ajustes de iOS. Los análisis se realizan en el dispositivo y el contenido de fotos y vídeos no se carga a servidores de LumaShelf. La app conserva en el dispositivo preferencias, selecciones, etiquetas y colecciones que creas.",
+    "## 3. Ubicación y mapas",
+    "La vista de mapa usa las coordenadas que ya están guardadas en los metadatos de tus fotos. LumaShelf no solicita tu ubicación actual. Apple Maps puede recibir solicitudes de mapa y de la zona visible para mostrar el mapa centrado en esas ubicaciones. LumaShelf no envía las fotos ni sus metadatos a Apple Maps.",
+    "## 4. Exportaciones y copias",
+    "Solo se exportan elementos cuando eliges un destino en Archivos e inicias la copia. Puedes elegir iCloud Drive u otros proveedores o unidades que Archivos muestre. Esos proveedores aplican sus propias políticas. La descarga de originales almacenados únicamente en iCloud requiere que la actives.",
+    "## 5. Compras y proveedores",
+    "Apple procesa los pagos y mantiene la información de compra conforme a sus políticas. RevenueCat recibe un identificador técnico de instalación y los datos de producto, transacción y derechos necesarios para mostrar ofertas, procesar compras y restaurarlas. No recibe el contenido de tu fototeca a través de LumaShelf.",
+    "## 6. Notificaciones y conservación",
+    "Si autorizas recordatorios, LumaShelf programa notificaciones locales en este dispositivo después de un análisis que encuentra elementos por revisar. No realiza análisis en segundo plano. Los datos locales se eliminan al borrar la app, pero las fotos originales siguen bajo el control de Fotos y las exportaciones siguen en el destino que elegiste.",
+    "## 7. Derechos y cambios",
+    "Puedes solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad escribiendo al contacto anterior. También puedes reclamar ante la Agencia Española de Protección de Datos. Publicaremos aquí los cambios materiales con una nueva fecha de actualización."
+  ],
+  body_en: [
+    "LumaShelf helps you review and organize items in Apple Photos. This policy explains what the app processes and which services are involved when you use it.",
+    "## 1. Controller and contact",
+    "The controller is Lester Romero Bernardo (RomeroDev), Valencia, Spain. Privacy and support contact: romerodev.app@gmail.com.",
+    "## 2. Photos and videos",
+    "LumaShelf requests Photos access when you choose to use your library. Access can be limited and revoked in iOS Settings. Analysis runs on your device, and photo and video content is not uploaded to LumaShelf servers. The app keeps preferences, selections, tags, and collections you create on this device.",
+    "## 3. Location and maps",
+    "The map view uses coordinates already stored in your photos’ metadata. LumaShelf does not request your current location. Apple Maps may receive map and visible-area requests to display a map centered on those locations. LumaShelf does not send your photos or their metadata to Apple Maps.",
+    "## 4. Exports and backups",
+    "Items are exported only when you choose a destination in Files and start the copy. You can choose iCloud Drive or other providers and drives shown by Files. Those providers apply their own policies. Downloading originals stored only in iCloud requires your choice.",
+    "## 5. Purchases and providers",
+    "Apple processes payments and keeps purchase information under its policies. RevenueCat receives a technical installation identifier and the product, transaction, and entitlement data needed to show offerings, process purchases, and restore them. It does not receive your library content through LumaShelf.",
+    "## 6. Notifications and retention",
+    "If you allow reminders, LumaShelf schedules local notifications on this device after a scan finds items for review. It does not scan in the background. Local app data is removed when you delete the app, but original photos remain under Photos control and exports remain at the destination you chose.",
+    "## 7. Rights and changes",
+    "You may request access, rectification, deletion, restriction, objection, or portability using the contact above. You may also complain to the Spanish Data Protection Agency. Material changes will be posted here with a new update date."
+  ]
+};
+
+const lumaShelfTerms: LegalPage = {
+  title: "Términos de uso de LumaShelf",
+  title_en: "LumaShelf Terms of Use",
+  updatedAt: "2026-12-01",
+  body: [
+    "LumaShelf ofrece herramientas para revisar, clasificar y exportar elementos de tu propia fototeca. Debes tener derecho a acceder a los elementos que revisas.",
+    "## 1. Sugerencias y eliminación",
+    "Las detecciones de copias, similitud y calidad son orientativas y pueden equivocarse. Comprueba los elementos propuestos y la versión que quieres conservar. LumaShelf solicita a Fotos que aplique la eliminación únicamente después de que confirmes la acción del sistema.",
+    "## 2. Exportaciones",
+    "Eres responsable de seleccionar el destino correcto y de proteger las copias que crees. El acceso a iCloud Drive, discos externos y otros servicios depende de Archivos, iOS y del proveedor elegido.",
+    "## 3. Compras",
+    "Las compras se procesan con Apple In-App Purchase. Apple muestra el precio local, el periodo y las condiciones antes de confirmar. En España, los precios base son 9,99 € por año para LumaShelf Plus anual y 19,99 € para la compra de por vida; otros territorios muestran el precio local de Apple. El plan anual se renueva automáticamente hasta que lo canceles. La compra de por vida es un pago único. Actualmente no hay una prueba gratuita activa. Si se presenta una oferta, Apple mostrará su duración, elegibilidad y precio posterior antes de comprar.",
+    "Puedes gestionar o cancelar una suscripción en Ajustes > tu nombre > Suscripciones. Eliminar la app no cancela una suscripción. Apple gestiona las solicitudes de reembolso en reportaproblem.apple.com.",
+    "## 4. Contacto y legislación",
+    "Se aplica la legislación española sin perjuicio de tus derechos imperativos como consumidor. Contacto: romerodev.app@gmail.com."
+  ],
+  body_en: [
+    "LumaShelf provides tools to review, classify, and export items from your own photo library. You must have the right to access the items you review.",
+    "## 1. Suggestions and deletion",
+    "Copy, similarity, and quality detections are estimates and can be wrong. Check suggested items and the version you want to keep. LumaShelf asks Photos to apply a deletion only after you confirm the system action.",
+    "## 2. Exports",
+    "You are responsible for choosing the correct destination and protecting the copies you create. Access to iCloud Drive, external drives, and other services depends on Files, iOS, and the provider you choose.",
+    "## 3. Purchases",
+    "Purchases use Apple In-App Purchase. Apple shows the local price, duration, and terms before confirmation. In Spain, the base prices are €9.99 per year for LumaShelf Plus Annual and €19.99 for the lifetime purchase; other territories show Apple’s local price. The annual plan renews automatically until cancelled. Lifetime is a one-time purchase. No free trial is currently active. If an offer is presented, Apple will show its duration, eligibility, and post-offer price before purchase.",
+    "Manage or cancel a subscription in Settings > your name > Subscriptions. Deleting the app does not cancel a subscription. Apple handles refund requests at reportaproblem.apple.com.",
+    "## 4. Contact and law",
+    "Spanish law applies without limiting mandatory consumer rights. Contact: romerodev.app@gmail.com."
+  ]
+};
+
+const lumaShelfSubscriptionTerms: LegalPage = {
+  title: "Condiciones de compra de LumaShelf Plus",
+  title_en: "LumaShelf Plus Purchase Terms",
+  updatedAt: "2026-12-01",
+  body: [
+    "LumaShelf Plus ofrece una suscripción anual con renovación automática y una compra única de por vida. Las opciones aparecen en la app cuando están disponibles en tu territorio.",
+    "## Plan anual",
+    "El precio base en España es 9,99 € por año. La suscripción se renueva automáticamente al precio local mostrado por Apple, salvo que la canceles antes de la siguiente renovación. Puedes cancelarla desde Ajustes > tu nombre > Suscripciones. La eliminación de la app no cancela el plan.",
+    "## Compra de por vida",
+    "El precio base en España es 19,99 €. Es un pago único sin renovación.",
+    "## Pruebas y reembolsos",
+    "No hay una prueba gratuita activa actualmente. Apple muestra la elegibilidad, el precio y las condiciones de cualquier oferta antes de confirmar. Apple gestiona los reembolsos en reportaproblem.apple.com.",
+    "## Restauración y soporte",
+    "Puedes restaurar compras desde LumaShelf. Para gestionar la suscripción usa Ajustes > tu nombre > Suscripciones. Contacto: romerodev.app@gmail.com."
+  ],
+  body_en: [
+    "LumaShelf Plus offers an annual auto-renewable subscription and a one-time lifetime purchase. Options appear in the app when available in your territory.",
+    "## Annual plan",
+    "The Spain base price is €9.99 per year. The plan renews automatically at the local price shown by Apple unless cancelled before the next renewal. Cancel in Settings > your name > Subscriptions. Deleting the app does not cancel the plan.",
+    "## Lifetime purchase",
+    "The Spain base price is €19.99. It is a one-time payment with no renewal.",
+    "## Trials and refunds",
+    "No free trial is currently active. Apple shows eligibility, price, and terms for any offer before confirmation. Apple handles refunds at reportaproblem.apple.com.",
+    "## Restore and support",
+    "You can restore purchases from LumaShelf. Manage subscriptions in Settings > your name > Subscriptions. Contact: romerodev.app@gmail.com."
+  ]
+};
+
+export const lumaShelfApp: AppItem = {
+  id: "lumashelf",
+  slug: "lumashelf",
+  name: "LumaShelf",
+  tagline: "Tu fototeca, ordenada con calma y bajo tu control.",
+  tagline_en: "A calmer, more considered photo library.",
+  shortDescription: "Encuentra copias, fotos parecidas y vídeos grandes; revisa cada cambio y guarda copias donde prefieras.",
+  shortDescription_en: "Find copies, similar photos, and large videos; review every change and back up where you choose.",
+  longDescription: "LumaShelf ayuda a entender cuánto espacio ocupan las oportunidades de limpieza, comparar versiones, crear estructuras de categorías y exportar copias incrementales. Las sugerencias requieren revisión y la eliminación solo ocurre después de la confirmación del sistema Fotos.",
+  longDescription_en: "LumaShelf helps you understand the storage behind cleanup suggestions, compare versions, create category structures, and export incremental copies. Suggestions require review, and deletion happens only after confirmation in Photos.",
+  problem: "Una fototeca grande dificulta encontrar copias, revisar contenido y decidir qué conservar sin perder el control.",
+  problem_en: "A large photo library makes it harder to find copies, review content, and decide what to keep without losing control.",
+  benefits: [
+    "Propuestas transparentes: Consulta el recuento y el espacio medido antes de actuar.",
+    "Conserva lo importante: Revisa duplicados y elige una o varias versiones para mantener.",
+    "Organización flexible: Combina colecciones, subcolecciones y etiquetas.",
+    "Copias bajo tu control: Exporta a destinos compatibles con Archivos."
+  ],
+  benefits_en: [
+    "Transparent suggestions: See item counts and measured storage before acting.",
+    "Keep what matters: Review duplicates and choose one or more versions to keep.",
+    "Flexible organization: Combine collections, nested collections, and tags.",
+    "Backups you control: Export to destinations supported by Files."
+  ],
+  features: [
+    "Copias exactas y fotos similares: Compara los elementos antes de marcar una propuesta.",
+    "Calidad y tamaño: Revisa posibles problemas de imagen y vídeos grandes.",
+    "Fototeca organizada: Capturas, Live Photos, favoritos, panorámicas y más.",
+    "Mapa de recuerdos: Explora ubicaciones guardadas en los metadatos de Fotos.",
+    "Exportación incremental: Guarda una copia en una carpeta que elijas en Archivos."
+  ],
+  features_en: [
+    "Exact copies and similar photos: Compare items before marking a suggestion.",
+    "Quality and size: Review possible image issues and large videos.",
+    "Organized library: Screenshots, Live Photos, favorites, panoramas, and more.",
+    "Memory map: Explore locations saved in Photos metadata.",
+    "Incremental export: Save a copy to a folder you choose in Files."
+  ],
+  audience: "Personas que quieren liberar espacio y organizar una fototeca grande sin automatizar decisiones de borrado.",
+  audience_en: "People who want to free storage and organize a large photo library without automating deletion decisions.",
+  status: "coming_soon",
+  featured: false,
+  screenshots: [],
+  category: "Fotografía y vídeo",
+  category_en: "Photo & Video",
+  platform: ["iOS", "iPadOS"],
+  supportEmail: "romerodev.app@gmail.com",
+  bundleIdentifier: "app.siftexport.lumashelf",
+  version: "1.0",
+  primaryCtaLabel: "Ver soporte",
+  primaryCtaLabel_en: "Get support",
+  primaryCtaUrl: "/es/casos/lumashelf/soporte/",
+  secondaryCtaLabel: "Política de privacidad",
+  secondaryCtaLabel_en: "Privacy policy",
+  secondaryCtaUrl: "/es/casos/lumashelf/privacidad/",
+  colorPrimary: "#101316",
+  colorSecondary: "#E5F54D",
+  updatedAt: "2026-12-01",
+  seo: {
+    title: "LumaShelf: limpia y organiza tu fototeca | RomeroDev",
+    description: "Revisa duplicados, fotos similares y vídeos grandes. Decide qué conservar y exporta copias incrementales con LumaShelf."
+  },
+  faq: [
+    {
+      question: "¿LumaShelf borra fotos automáticamente?",
+      question_en: "Does LumaShelf delete photos automatically?",
+      answer: "No. Las propuestas se revisan antes y Fotos solicita una confirmación del sistema antes de borrar.",
+      answer_en: "No. Suggestions are reviewed first, and Photos asks for system confirmation before deletion."
+    },
+    {
+      question: "¿Se suben mis fotos a Internet?",
+      question_en: "Are my photos uploaded?",
+      answer: "No se cargan a servidores de LumaShelf. Las exportaciones solo se escriben en el destino que eliges; Apple Maps puede cargar contenido cartográfico.",
+      answer_en: "They are not uploaded to LumaShelf servers. Exports are written only to your chosen destination; Apple Maps may load map content."
+    },
+    {
+      question: "¿Qué incluye LumaShelf Plus?",
+      question_en: "What does LumaShelf Plus include?",
+      answer: "La app muestra las funciones y el precio final disponibles en tu territorio antes de comprar. España es el territorio base para los precios.",
+      answer_en: "The app shows the features and final price available in your territory before purchase. Spain is the base pricing territory."
+    }
+  ],
+  legal: {
+    privacy: lumaShelfPrivacy,
+    terms: lumaShelfTerms,
+    subscriptions: lumaShelfSubscriptionTerms
+  }
+};
