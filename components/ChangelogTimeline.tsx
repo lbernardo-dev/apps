@@ -77,12 +77,12 @@ export function ChangelogTimeline({ app }: { app: AppItem }) {
       if (!active || live.length === 0) return;
 
       // Keep snapshot-only versions while letting live editorial rows override
-      // matching versions. Reps keeps Apple's checked-in current release if its
+      // matching versions. Keep Apple's checked-in current release when a
       // live row is stale; older live entries still fill out its history.
       setEntries((current) => {
         const byVersion = new Map(current.map((entry) => [entry.version, entry]));
         for (const entry of live) {
-          if (app.slug === "reps" && entry.version === app.appStore?.version) continue;
+          if (entry.version === app.appStore?.version && byVersion.has(entry.version)) continue;
           const snapshotEntry = byVersion.get(entry.version);
           byVersion.set(
             entry.version,
@@ -139,7 +139,7 @@ export function ChangelogTimeline({ app }: { app: AppItem }) {
         <ol className="relative mt-12 space-y-8 border-l border-line pl-8" aria-label={isEs ? "Historial de versiones" : "Version history"}>
           {sorted.map((entry) => {
             const localized = changelogTextForLocale(entry, locale);
-            const isCurrent = entry.isCurrent === true || entry.version === app.appStore?.version;
+            const isCurrent = app.appStore?.version ? entry.version === app.appStore.version : entry.isCurrent === true;
             const isUpcoming = Boolean(
               app.appStore?.version && compareVersions(entry.version, app.appStore.version) > 0 && !isCurrent
             );

@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return buildMetadata(`Términos de uso: ${app.name}`, app.legal?.terms?.title || `Términos de uso de ${app.name}`);
   }
   if (subpage === "suscripciones") {
-    return buildMetadata(`Condiciones de suscripción: ${app.name}`, app.legal?.subscriptions?.title || `Condiciones de compra de ${app.name}`);
+    return buildMetadata(app.legal?.subscriptions?.title || `Condiciones de compra: ${app.name}`, app.legal?.subscriptions?.title || `Condiciones de compra de ${app.name}`);
   }
   if (subpage === "seguridad-familiar") {
     return buildMetadata(`Seguridad familiar: ${app.name}`, app.legal?.safety?.title || `Compromiso de seguridad familiar de ${app.name}`);

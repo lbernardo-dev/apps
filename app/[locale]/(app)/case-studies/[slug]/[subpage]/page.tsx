@@ -79,7 +79,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return buildMetadata(`Terms of use: ${app.name}`, app.legal?.terms?.title_en || `Terms of use of ${app.name}`);
   }
   if (subpage === "subscriptions") {
-    return buildMetadata(`Subscription terms: ${app.name}`, app.legal?.subscriptions?.title_en || `Subscription conditions of ${app.name}`);
+    return buildMetadata(app.legal?.subscriptions?.title_en || `Subscription terms: ${app.name}`, app.legal?.subscriptions?.title_en || `Purchase conditions of ${app.name}`);
   }
   if (subpage === "family-safety") {
     return buildMetadata(`Family safety: ${app.name}`, app.legal?.safety?.title_en || `Family safety statement for ${app.name}`);

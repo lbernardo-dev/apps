@@ -3,61 +3,46 @@
     "appId": "6760143192",
     "trackName": "VitalsPath: Salud Familiar",
     "trackViewUrl": "https://apps.apple.com/es/app/vitalspath-salud-familiar/id6760143192",
-    "version": "2.3.4",
-    "releaseNotes": "Los recordatorios de medicación son más fiables y los resúmenes de dosis omitidas te llevan directamente a las dosis correspondientes. También es más fiable el historial de notificaciones. Ahora puedes registrar la tristeza y elegir cuándo termina una pausa del tratamiento, incluida la reanudación automática. La fecha elegida coincide con la que guarda VitalsPath. Hemos mejorado la accesibilidad de controles importantes y la estabilidad de los cuidados, perfiles compartidos e informes.",
-    "currentVersionReleaseDate": null,
+    "version": "2.4.1",
+    "releaseNotes": "• Modo Consulta Médica: prepara tu cita 48 horas antes con un resumen clínico de 1 página en PDF, preguntas sugeridas por especialidad y notas personales.\n• Registro sin fricción con Siri y Atajos: registra tu próxima toma pendiente o un síntoma en segundos con tu voz.\n• Rachas resilientes: tus días de descanso mensual protegen tu racha sin penalizarte a mitad del día.\n• CareCircle 2.0: señal de última actividad para tu tranquilidad familiar y envío rápido de ánimo o recordatorios cariñosos.\n• Resumen semanal inteligente cada domingo.",
+    "currentVersionReleaseDate": "2026-11-27T06:45:03Z",
     "minimumOsVersion": "18.0",
     "formattedPrice": "Gratis",
     "languages": [
       "AR",
-      "BS",
-      "CA",
-      "HR",
-      "CS",
-      "DA",
       "NL",
       "EN",
-      "FI",
       "FR",
       "DE",
-      "EL",
-      "HE",
       "HI",
-      "HU",
-      "ID",
       "IT",
       "JA",
       "KO",
-      "MS",
-      "NB",
       "PL",
       "PT",
-      "RO",
       "RU",
       "ZH",
-      "SK",
       "ES",
-      "SV",
-      "TH",
-      "TR",
-      "UK",
-      "VI"
+      "ZH",
+      "TR"
     ],
     "averageUserRating": 5,
     "userRatingCount": 4,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-14T05:54:25Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "210137088"
   },
   "reps": {
     "appId": "6775801149",
     "trackName": "StreakReps: Rutinas y Pesas",
     "trackViewUrl": "https://apps.apple.com/es/app/streakreps-rutinas-y-pesas/id6775801149",
-    "version": "1.1.5",
-    "releaseNotes": "Descubre una experiencia StreakReps Pro más clara, con precios localizados, nuevas ilustraciones para los planes y una restauración de compras más sencilla. También hemos mejorado el cierre de los entrenamientos y la estabilidad de la app.",
-    "currentVersionReleaseDate": "2026-10-12T08:01:19Z",
+    "version": "1.2.0",
+    "releaseNotes": "StreakReps 1.2.0 trae una gran mejora visual y funcional para tus entrenamientos:\n\nNOVEDADES\n• Año en revisión: Sigue tu constancia anual con el mapa de calor completo y toca para ver el desglose por meses y días.\n• Comunidad: Conecta con otros atletas mediante Apple Game Center, comparte entrenamientos y gestiona tu perfil social.\n• Fotos en el resumen: Añade fotos desde tu galería o cámara directamente en tus entrenamientos ya finalizados.\n\nMEJORAS\n• Controles de sesión más claros y entrenador de voz mejorado.\n• Gráficos de progreso interactivos.\n• Inicio más rápido y navegación más limpia.",
+    "currentVersionReleaseDate": "2026-11-27T17:48:30Z",
     "minimumOsVersion": "26.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -67,19 +52,20 @@
     "averageUserRating": 5,
     "userRatingCount": 1,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-14T05:24:31.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
     "reviewsSyncStatus": "complete",
-    "buildNumber": "1152026101001"
+    "buildNumber": null,
+    "fileSizeBytes": "120830976"
   },
   "shield": {
     "appId": "6790398619",
-    "trackName": "MaskID: Protege Datos Privados",
-    "trackViewUrl": "https://apps.apple.com/es/app/maskid-protege-datos-privados/id6790398619",
-    "version": "1.1.2",
-    "releaseNotes": "• Nuevo Perfil de Usuario: Gestiona tus datos personales y foto de perfil desde la cámara o fototeca con guardado seguro en el dispositivo.\n• Botón Central de Escaneo: Icono de cámara ampliado con máximo contraste y visibilidad en todos los temas.\n• Integración Temática: Cabeceras, galerías y ajustes adaptados armónicamente al tema activo y atmósfera de Halloween 2026.\n• Scroll y Navegación Mejorados: Desplazamiento vertical perfeccionado en el paywall para una experiencia más fluida y estable.\n• Nuevos Iconos V3: Actualización oficial de los iconos de la aplicación para los temas Base y Noche de Halloween.\n• Rendimiento y Accesibilidad: Mejoras de respuesta táctil, optimizaciones generales y cobertura completa de localización.",
-    "currentVersionReleaseDate": "2026-10-03",
+    "trackName": "MaskID: Protege tu identidad",
+    "trackViewUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619",
+    "version": "1.1.8",
+    "releaseNotes": "Acceso a la Bóveda más rápido, seguro y fluido: Face ID y PIN ahora se desbloquean al instante sin interrupciones.\n\nNOVEDADES Y MEJORAS\n• Bóveda renovada: Desbloqueo inmediato con Face ID o PIN, botón directo para bloquear en cualquier momento y bloqueo automático al salir, apagar la pantalla o tras 1 minuto de inactividad.\n• Miniaturas protegidas: Previsualiza tus documentos recientes con sus redacciones aplicadas. Los archivos de la bóveda se mantienen difuminados con protección visual hasta que los desbloqueas.\n• Pestaña destacada: Acceso más claro y directo a tu bóveda protegida desde la barra principal.\n• Mayor fluidez y estabilidad: Eliminados parpadeos visuales al identificarte y optimizada la sincronización segura en segundo plano.",
+    "currentVersionReleaseDate": "2026-11-26T20:22:08Z",
     "minimumOsVersion": "18.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -89,18 +75,20 @@
     "averageUserRating": 5,
     "userRatingCount": 1,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "61403136"
   },
   "renuvia": {
     "appId": "6804756403",
     "trackName": "Renuvia: Vencimientos",
     "trackViewUrl": "https://apps.apple.com/es/app/renuvia-vencimientos/id6804756403",
-    "version": "1.1.1",
-    "releaseNotes": "Renuvia 1.1.1 te ayuda a anticiparte a cada renovación. Descubre el tema y el evento de Halloween, cambia de tema con una experiencia más fluida y consulta con mayor claridad los próximos compromisos y sus plazos para decidir. Incluye mejoras de accesibilidad, estabilidad y rendimiento.",
-    "currentVersionReleaseDate": "2026-10-03",
+    "version": "1.1.6",
+    "releaseNotes": "Renuvia Premium ofrece ahora 15 días de acceso completo a quienes estrenan la app y a quienes ya usan Free, sin iniciar pagos ni suscripciones automáticamente. Después, puedes elegir una compra única de acceso vitalicio para conservar las funciones Premium. Las suscripciones activas mantienen el acceso de pago hasta que termine el periodo actual y no se renovarán. Quienes las tienen no reciben los 15 días de acceso. El tema estándar y el icono original vuelven a estar activados por omisión; puedes volver a elegir temas de temporada en Ajustes. También facilitamos el envío de comentarios desde Ajustes y la configuración de recordatorios.",
+    "currentVersionReleaseDate": "2026-11-29T16:47:07Z",
     "minimumOsVersion": "17.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -110,18 +98,20 @@
     "averageUserRating": 5,
     "userRatingCount": 1,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "37490688"
   },
   "kinsera": {
     "appId": "6805556421",
     "trackName": "Kinsera: Control parental",
     "trackViewUrl": "https://apps.apple.com/es/app/kinsera-control-parental/id6805556421",
-    "version": "1.1.2",
-    "releaseNotes": "Novedades de Kinsera\n\n• Elige un tema y su icono asociado; ahora se mantiene coherente en la pantalla de inicio y dentro de la app.\n• El plan anual de Kinsera Plus muestra claramente la prueba gratuita de 7 días, el precio y las condiciones de renovación antes de comprar.\n• El paywall renovado facilita comparar planes, consultar funciones y desplazarse por toda la información.\n• Ajustes generales y mejoras de estabilidad.",
-    "currentVersionReleaseDate": "2026-10-11",
+    "version": "1.1.5",
+    "releaseNotes": "Quienes empiezan a usar Kinsera pueden conocer las herramientas familiares con 15 días de acceso completo a Kinsera Plus. Al terminar el periodo, deciden si confirman una compra única; no se inicia ningún cobro automático ni suscripción recurrente. Desde Ajustes pueden restaurar compras válidas y consultar el estado de renovación de una suscripción existente. Los datos familiares siguen disponibles cuando finaliza el acceso Plus. La app también permite enviar comentarios y recuerda no incluir nombres de menores, datos de apps o sitios web ni historial de actividad.",
+    "currentVersionReleaseDate": "2026-12-01T19:44:53Z",
     "minimumOsVersion": "26.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -131,14 +121,27 @@
     "averageUserRating": 0,
     "userRatingCount": 0,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "94924800"
   },
   "__changelog": {
     "vitalspath": {
       "entries": [
+        {
+          "appSlug": "vitalspath",
+          "version": "2.4.1",
+          "releaseNotes": "• Modo Consulta Médica: prepara tu cita 48 horas antes con un resumen clínico de 1 página en PDF, preguntas sugeridas por especialidad y notas personales.\n• Registro sin fricción con Siri y Atajos: registra tu próxima toma pendiente o un síntoma en segundos con tu voz.\n• Rachas resilientes: tus días de descanso mensual protegen tu racha sin penalizarte a mitad del día.\n• CareCircle 2.0: señal de última actividad para tu tranquilidad familiar y envío rápido de ánimo o recordatorios cariñosos.\n• Resumen semanal inteligente cada domingo.",
+          "releaseDate": "2026-11-27",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/vitalspath-salud-familiar/id6760143192",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "• Doctor Visit Brief: prepare 48 hours ahead with a 1-page clinical PDF summary, specialty-tailored questions, and personal notes.\n• Zero-Touch Logging with Siri & Shortcuts: log your next due dose or a symptom in seconds using your voice.\n• Resilient Streaks: monthly streak freezes protect your progress without penalizing pending doses mid-day.\n• CareCircle 2.0: last-active peace-of-mind signal and 1-tap encouragement or gentle reminders for loved ones.\n• Smart Sunday weekly health summary."
+        },
         {
           "version": "2.3.8",
           "buildNumber": "2382026102801",
@@ -237,7 +240,7 @@
             "es",
             "en"
           ],
-          "isCurrent": true
+          "isCurrent": false
         },
         {
           "version": "2.3.3",
@@ -302,7 +305,8 @@
           "translatedLocales": [
             "es",
             "en"
-          ]
+          ],
+          "isCurrent": false
         },
         {
           "version": "2.2.2",
@@ -336,7 +340,8 @@
           ],
           "source": "app_store",
           "sourceUrl": "https://apps.apple.com/es/app/vitalspath-control-medicaci%C3%B3n/id6760143192",
-          "buildNumber": "222202608291"
+          "buildNumber": "222202608291",
+          "isCurrent": false
         },
         {
           "version": "2.2.0",
@@ -368,7 +373,8 @@
             "es"
           ],
           "source": "app_store",
-          "sourceUrl": "https://apps.apple.com/es/app/vitalspath-control-medicaci%C3%B3n/id6760143192"
+          "sourceUrl": "https://apps.apple.com/es/app/vitalspath-control-medicaci%C3%B3n/id6760143192",
+          "isCurrent": false
         },
         {
           "version": "2.1.10",
@@ -401,19 +407,31 @@
             "es"
           ],
           "source": "app_store",
-          "sourceUrl": "https://apps.apple.com/es/app/vitalspath-control-medicaci%C3%B3n/id6760143192"
+          "sourceUrl": "https://apps.apple.com/es/app/vitalspath-control-medicaci%C3%B3n/id6760143192",
+          "isCurrent": false
         }
       ]
     },
     "reps": {
       "entries": [
         {
+          "appSlug": "reps",
+          "version": "1.2.0",
+          "releaseNotes": "StreakReps 1.2.0 trae una gran mejora visual y funcional para tus entrenamientos:\n\nNOVEDADES\n• Año en revisión: Sigue tu constancia anual con el mapa de calor completo y toca para ver el desglose por meses y días.\n• Comunidad: Conecta con otros atletas mediante Apple Game Center, comparte entrenamientos y gestiona tu perfil social.\n• Fotos en el resumen: Añade fotos desde tu galería o cámara directamente en tus entrenamientos ya finalizados.\n\nMEJORAS\n• Controles de sesión más claros y entrenador de voz mejorado.\n• Gráficos de progreso interactivos.\n• Inicio más rápido y navegación más limpia.",
+          "releaseDate": "2026-11-27",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/streakreps-rutinas-y-pesas/id6775801149",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "StreakReps 1.2.0 brings a major visual and functional upgrade to your training:\n\nNEW\n• Year in Review: Track your annual consistency with a full-width heatmap and tap to open detailed monthly and weekday breakdowns.\n• Community & Social: Connect with other athletes via Apple Game Center, share workouts, and manage moderation safely.\n• Progress Photos in Summaries: Attach photos from your library or camera directly to completed workouts.\n\nIMPROVED\n• Streamlined active workout controls and clearer voice coaching.\n• Interactive progress charts with tap-to-inspect daily values.\n• Faster app launch and cleaner navigation headers."
+        },
+        {
           "version": "1.1.5",
           "buildNumber": "1152026101001",
           "releaseNotes": "Descubre una experiencia StreakReps Pro más clara, con precios localizados, nuevas ilustraciones para los planes y una restauración de compras más sencilla. También hemos mejorado el cierre de los entrenamientos y la estabilidad de la app.",
           "releaseNotesEn": "Enjoy a clearer StreakReps Pro experience with localized pricing, new plan artwork, and simpler purchase restoration. We also improved workout completion and app stability.",
           "releaseDate": "2026-10-12",
-          "isCurrent": true,
+          "isCurrent": false,
           "source": "app_store",
           "sourceUrl": "https://apps.apple.com/es/app/streakreps-rutinas-y-pesas/id6775801149",
           "detectedAt": "2026-10-14T05:24:31.000Z",
@@ -598,6 +616,17 @@
     "shield": {
       "entries": [
         {
+          "appSlug": "shield",
+          "version": "1.1.8",
+          "releaseNotes": "Acceso a la Bóveda más rápido, seguro y fluido: Face ID y PIN ahora se desbloquean al instante sin interrupciones.\n\nNOVEDADES Y MEJORAS\n• Bóveda renovada: Desbloqueo inmediato con Face ID o PIN, botón directo para bloquear en cualquier momento y bloqueo automático al salir, apagar la pantalla o tras 1 minuto de inactividad.\n• Miniaturas protegidas: Previsualiza tus documentos recientes con sus redacciones aplicadas. Los archivos de la bóveda se mantienen difuminados con protección visual hasta que los desbloqueas.\n• Pestaña destacada: Acceso más claro y directo a tu bóveda protegida desde la barra principal.\n• Mayor fluidez y estabilidad: Eliminados parpadeos visuales al identificarte y optimizada la sincronización segura en segundo plano.",
+          "releaseDate": "2026-11-26",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "Faster, smoother, and more secure Vault access: Face ID and PIN now unlock instantly with no flickering.\n\nWHAT'S NEW & IMPROVEMENTS\n• Upgraded Vault: Instant unlock with Face ID or PIN, a direct button to lock whenever you want, and automatic locking when leaving the tab, locking your screen, or after 1 minute of inactivity.\n• Protected Thumbnails: Preview your recent documents with their actual redactions applied. Vaulted documents stay securely blurred until you unlock them.\n• Prominent Tab: Clearer, faster access to your encrypted Vault directly from the main navigation bar.\n• Smoother Experience: Eliminated momentary screen flickers upon biometric authentication and refined on-device security transitions."
+        },
+        {
           "version": "1.1.2",
           "releaseNotes": "• Nuevo Perfil de Usuario: Gestiona tus datos personales y foto de perfil desde la cámara o fototeca con guardado seguro en el dispositivo.\n• Botón Central de Escaneo: Icono de cámara ampliado con máximo contraste y visibilidad en todos los temas.\n• Integración Temática: Cabeceras, galerías y ajustes adaptados armónicamente al tema activo y atmósfera de Halloween 2026.\n• Scroll y Navegación Mejorados: Desplazamiento vertical perfeccionado en el paywall para una experiencia más fluida y estable.\n• Nuevos Iconos V3: Actualización oficial de los iconos de la aplicación para los temas Base y Noche de Halloween.\n• Rendimiento y Accesibilidad: Mejoras de respuesta táctil, optimizaciones generales y cobertura completa de localización.",
           "releaseDate": "2026-10-03",
@@ -618,7 +647,8 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         },
         {
           "version": "1.0.8",
@@ -643,7 +673,8 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         },
         {
           "version": "1.0.6",
@@ -677,7 +708,8 @@
           ],
           "buildNumber": "106202608271",
           "source": "app_store",
-          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619"
+          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619",
+          "isCurrent": false
         },
         {
           "version": "1.0.4",
@@ -709,7 +741,8 @@
             "es"
           ],
           "source": "app_store",
-          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619"
+          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619",
+          "isCurrent": false
         },
         {
           "version": "1.0.2",
@@ -742,12 +775,24 @@
             "es"
           ],
           "source": "app_store",
-          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619"
+          "sourceUrl": "https://apps.apple.com/es/app/maskid-protege-tu-identidad/id6790398619",
+          "isCurrent": false
         }
       ]
     },
     "renuvia": {
       "entries": [
+        {
+          "appSlug": "renuvia",
+          "version": "1.1.6",
+          "releaseNotes": "Renuvia Premium ofrece ahora 15 días de acceso completo a quienes estrenan la app y a quienes ya usan Free, sin iniciar pagos ni suscripciones automáticamente. Después, puedes elegir una compra única de acceso vitalicio para conservar las funciones Premium. Las suscripciones activas mantienen el acceso de pago hasta que termine el periodo actual y no se renovarán. Quienes las tienen no reciben los 15 días de acceso. El tema estándar y el icono original vuelven a estar activados por omisión; puedes volver a elegir temas de temporada en Ajustes. También facilitamos el envío de comentarios desde Ajustes y la configuración de recordatorios.",
+          "releaseDate": "2026-11-29",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/renuvia-vencimientos/id6804756403",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "Renuvia Premium now gives new and current Free users 15 days of full access, with no payment or subscription starting automatically. After that, you can choose a one-time Lifetime purchase to keep Premium features. Active subscribers keep paid access until the current billing period ends, but their subscriptions will not renew; they are not eligible for the new access period. The standard theme and original icon are back by default, and you can choose seasonal themes again in Settings. We also made it easier to send feedback from Settings and follow the reminder setup flow."
+        },
         {
           "version": "1.1.1",
           "releaseNotes": "Renuvia 1.1.1 te ayuda a anticiparte a cada renovación. Descubre el tema y el evento de Halloween, cambia de tema con una experiencia más fluida y consulta con mayor claridad los próximos compromisos y sus plazos para decidir. Incluye mejoras de accesibilidad, estabilidad y rendimiento.",
@@ -769,7 +814,8 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         },
         {
           "version": "1.0.0",
@@ -784,12 +830,24 @@
           "localizations": {},
           "translated": false,
           "translationStatus": "pending",
-          "translatedLocales": []
+          "translatedLocales": [],
+          "isCurrent": false
         }
       ]
     },
     "kinsera": {
       "entries": [
+        {
+          "appSlug": "kinsera",
+          "version": "1.1.5",
+          "releaseNotes": "Quienes empiezan a usar Kinsera pueden conocer las herramientas familiares con 15 días de acceso completo a Kinsera Plus. Al terminar el periodo, deciden si confirman una compra única; no se inicia ningún cobro automático ni suscripción recurrente. Desde Ajustes pueden restaurar compras válidas y consultar el estado de renovación de una suscripción existente. Los datos familiares siguen disponibles cuando finaliza el acceso Plus. La app también permite enviar comentarios y recuerda no incluir nombres de menores, datos de apps o sitios web ni historial de actividad.",
+          "releaseDate": "2026-12-01",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/kinsera-control-parental/id6805556421",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "New users can explore Kinsera Plus with 15 days of full access to your family tools. When the period ends, they choose whether to confirm a one-time purchase; no automatic charge or recurring subscription starts. Restore eligible purchases from Settings and check the renewal status of an existing subscription. Family data remains available after Plus access ends. The app also adds a way to send feedback, with a reminder to leave out children’s names, app or website details, and activity history."
+        },
         {
           "version": "1.1.2",
           "releaseNotes": "Novedades de Kinsera\n\n• Elige un tema y su icono asociado; ahora se mantiene coherente en la pantalla de inicio y dentro de la app.\n• El plan anual de Kinsera Plus muestra claramente la prueba gratuita de 7 días, el precio y las condiciones de renovación antes de comprar.\n• El paywall renovado facilita comparar planes, consultar funciones y desplazarse por toda la información.\n• Ajustes generales y mejoras de estabilidad.",
@@ -811,7 +869,8 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         },
         {
           "version": "1.0.0",
@@ -826,12 +885,24 @@
           "localizations": {},
           "translated": false,
           "translationStatus": "pending",
-          "translatedLocales": []
+          "translatedLocales": [],
+          "isCurrent": false
         }
       ]
     },
     "upledger": {
       "entries": [
+        {
+          "appSlug": "upledger",
+          "version": "1.1.8",
+          "releaseNotes": "Los avisos de facturas llegan una sola vez por vencimiento. Corregimos las alertas duplicadas cuando un pago recurrente y su factura generada coincidían, y evitamos que un recordatorio vencido se reprograme una y otra vez.",
+          "releaseDate": "2026-11-30",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/upledger-finanzas-personales/id6797293742",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "Bill reminders now arrive only once for each due date. We fixed duplicate alerts when a recurring payment and its generated bill shared the same reminder time, and stopped missed reminders from being rescheduled repeatedly."
+        },
         {
           "version": "1.1.2",
           "releaseNotes": "Novedades de UpLedger 1.1.2:\n• Ofertas y Campañas de Evento: Disfruta de nuestra suscripción anual de evento con 50 % de descuento especial durante campañas festivas, con precio protegido en tus renovaciones.\n• Canje Nativo de Códigos de Oferta: Ahora puedes canjear códigos promocionales directamente desde el paywall o desde los Ajustes sin salir de UpLedger.\n• Motor de Suscripciones StoreKit 2: Sincronización instantánea de compras, comparativas de ahorro con precios reales de App Store y compatibilidad con el Periodo de Gracia de Facturación de 16 días.\n• Tema Festivo de Halloween: Disfruta de la atmósfera de temporada con toques temáticos en tu libro de cuentas, icono a juego y animaciones fluidas respetando accesibilidad.\n• Optimizaciones de Rendimiento: Mayor agilidad y estabilidad perfeccionada en iPhone, iPad y Apple Watch.",
@@ -853,12 +924,24 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         }
       ]
     },
     "schoolsnap": {
       "entries": [
+        {
+          "appSlug": "schoolsnap",
+          "version": "1.2.4",
+          "releaseNotes": "Empiece a capturar un aviso escolar desde la pantalla principal con un toque y revise sus fechas y tareas antes de guardarlo. Los recordatorios ahora están desactivados de forma predeterminada: usted decide si SchoolSnap puede enviarle alertas. Actívelos para recibir avisos localizados sobre próximos eventos y plazos escolares, incluidas las fechas de pago y autorización; puede desactivarlos cuando quiera. Hemos afinado su programación y cancelación para que el calendario escolar siga al día cuando cambien los planes. Las notificaciones no muestran los nombres de sus hijos en la pantalla bloqueada.",
+          "releaseDate": "2026-11-30",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/schoolsnap-agenda-para-padres/id6805556628",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "Capture a school notice from the main screen with one tap, then review its dates and tasks before saving. Reminders are now off by default, so you decide whether SchoolSnap can send alerts. Turn them on for timely, localized notifications about upcoming school events and deadlines, including payment and permission dates; switch them off at any time. We’ve refined reminder scheduling and cancellation to keep your school calendar clear as plans change. Reminder messages no longer include children’s names, protecting family details on your lock screen."
+        },
         {
           "version": "1.1.1",
           "releaseNotes": "Personaliza SchoolSnap con los temas Default y Halloween, cada uno con su icono correspondiente. El paywall de SchoolSnap Plus muestra ahora la prueba gratuita de 7 días, el precio de renovación y enlaces a los términos de uso y la política de privacidad.",
@@ -880,12 +963,24 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
         }
       ]
     },
     "snapinbox": {
       "entries": [
+        {
+          "appSlug": "snapinbox",
+          "version": "1.1.5",
+          "releaseNotes": "SnapInbox ofrece ahora 15 días de acceso Premium completo desde el primer lanzamiento, sin suscripción ni cobro automático. Los usuarios gratuitos actuales reciben una única transición de 15 días después de actualizar. Puedes comprar Lifetime en cualquier momento; es la única compra disponible. Los antiguos suscriptores conservan el acceso durante su periodo pagado. Al terminar, podrás exportar o borrar tus datos locales.",
+          "releaseDate": "2026-11-29",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/snapinbox-guarda-y-act%C3%BAa/id6805618705",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "SnapInbox now offers 15 days of full Premium access from first launch, with no subscription or automatic charge. Existing free users receive one 15-day transition period after updating. You can buy Lifetime at any time; it is the only purchase. Previous subscribers keep access through their paid period. After access ends, you can export or delete your local data."
+        },
         {
           "version": "1.1.1",
           "releaseNotes": "Los temas se actualizan en cuanto los aplicas. Halloween se abre en modo oscuro y muestra mejor el arte del evento en los detalles del tema y en la pantalla de inicio.",
@@ -907,7 +1002,38 @@
           "translationStatus": "partial",
           "translatedLocales": [
             "es"
-          ]
+          ],
+          "isCurrent": false
+        }
+      ]
+    },
+    "culmina": {
+      "entries": [
+        {
+          "appSlug": "culmina",
+          "version": "1.1.1",
+          "releaseNotes": "• Nuevo Onboarding guiado e interactivo: descubre la metodología de cierre de tareas y proyectos desde el primer instante.\n• Acceso rápido a Proyectos: botón destacado en la barra de navegación para saltar directamente a tus iniciativas activas.\n• Sincronización instantánea de tu foto de perfil en el encabezado de la app.\n• Botón «Nuevo» optimizado y alineado en la vista Hoy para capturar trabajo al instante.\n• Acceso completo de cortesía durante 15 días desde la primera apertura y opción de compra vitalicia de pago único.\n• Mejoras visuales y de rendimiento en iOS 18.",
+          "releaseDate": "2026-11-28",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/culmina-gestor-de-proyectos/id6809165529",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "• Guided, interactive onboarding: explore our closure methodology right away with a streamlined, hands-on experience.\n• Quick Project access: new prominent button in the tab bar to jump straight to your active projects.\n• Instant profile photo synchronization in the main app header.\n• Streamlined \"New\" action button on the Today screen for effortless task capture.\n• 15-day complimentary full access from your first launch, plus a one-time lifetime purchase option.\n• Visual refinements, improved contrast, and iOS 18 performance optimizations."
+        }
+      ]
+    },
+    "vitalsbud": {
+      "entries": [
+        {
+          "appSlug": "vitalsbud",
+          "version": "1.1.1",
+          "releaseNotes": "Organiza mejor la rutina diaria de tu mascota con el nuevo panel de cuidados. Consulta qué toca, registra las tareas completadas y cambia de mascota desde un mismo lugar. La gestión diaria de medicación facilita revisar los planes y el historial de dosis; los nuevos indicadores de salud te ayudan a seguir su evolución y preparar la próxima visita veterinaria. Durante las últimas 24 horas del acceso Plus incluido, puedes enviar comentarios privados por correo y recibir una ampliación única de 15 días. Se aceptan tanto sugerencias como problemas, y puedes obtener la ampliación una sola vez.",
+          "releaseDate": "2026-11-25",
+          "isCurrent": true,
+          "source": "app_store",
+          "sourceUrl": "https://apps.apple.com/es/app/vitalsbud-mascotas-y-salud/id6809153004",
+          "detectedAt": "2026-12-01T21:12:57.635Z",
+          "releaseNotesEn": "Keep your pet’s daily routine easier to follow with the new care dashboard. See what is due, track completed care, and move between pets from one place. Daily medication management gives you a clearer view of plans and dose history, while health insights help you follow progress and prepare for a vet visit. During the final 24 hours of your included Plus access, you can send private feedback by email and receive a one-time 15-day extension. Suggestions and reports of problems both count, and you can claim the extension once."
         }
       ]
     }
@@ -916,9 +1042,9 @@
     "appId": "6797293742",
     "trackName": "UpLedger: Finanzas Personales",
     "trackViewUrl": "https://apps.apple.com/es/app/upledger-finanzas-personales/id6797293742",
-    "version": "1.1.2",
-    "releaseNotes": "Novedades de UpLedger 1.1.2:\n• Ofertas y Campañas de Evento: Disfruta de nuestra suscripción anual de evento con 50 % de descuento especial durante campañas festivas, con precio protegido en tus renovaciones.\n• Canje Nativo de Códigos de Oferta: Ahora puedes canjear códigos promocionales directamente desde el paywall o desde los Ajustes sin salir de UpLedger.\n• Motor de Suscripciones StoreKit 2: Sincronización instantánea de compras, comparativas de ahorro con precios reales de App Store y compatibilidad con el Periodo de Gracia de Facturación de 16 días.\n• Tema Festivo de Halloween: Disfruta de la atmósfera de temporada con toques temáticos en tu libro de cuentas, icono a juego y animaciones fluidas respetando accesibilidad.\n• Optimizaciones de Rendimiento: Mayor agilidad y estabilidad perfeccionada en iPhone, iPad y Apple Watch.",
-    "currentVersionReleaseDate": "2026-10-11",
+    "version": "1.1.8",
+    "releaseNotes": "Los avisos de facturas llegan una sola vez por vencimiento. Corregimos las alertas duplicadas cuando un pago recurrente y su factura generada coincidían, y evitamos que un recordatorio vencido se reprograme una y otra vez.",
+    "currentVersionReleaseDate": "2026-11-30T23:34:11Z",
     "minimumOsVersion": "26.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -928,39 +1054,43 @@
     "averageUserRating": 5,
     "userRatingCount": 1,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "117856256"
   },
   "schoolsnap": {
     "appId": "6805556628",
     "trackName": "SchoolSnap: Agenda para Padres",
     "trackViewUrl": "https://apps.apple.com/es/app/schoolsnap-agenda-para-padres/id6805556628",
-    "version": "1.1.1",
-    "releaseNotes": "Personaliza SchoolSnap con los temas Default y Halloween, cada uno con su icono correspondiente. El paywall de SchoolSnap Plus muestra ahora la prueba gratuita de 7 días, el precio de renovación y enlaces a los términos de uso y la política de privacidad.",
-    "currentVersionReleaseDate": "2026-10-03",
+    "version": "1.2.4",
+    "releaseNotes": "Empiece a capturar un aviso escolar desde la pantalla principal con un toque y revise sus fechas y tareas antes de guardarlo. Los recordatorios ahora están desactivados de forma predeterminada: usted decide si SchoolSnap puede enviarle alertas. Actívelos para recibir avisos localizados sobre próximos eventos y plazos escolares, incluidas las fechas de pago y autorización; puede desactivarlos cuando quiera. Hemos afinado su programación y cancelación para que el calendario escolar siga al día cuando cambien los planes. Las notificaciones no muestran los nombres de sus hijos en la pantalla bloqueada.",
+    "currentVersionReleaseDate": "2026-11-30T04:32:19Z",
     "minimumOsVersion": "17.0",
     "formattedPrice": "Gratis",
     "languages": [
       "EN",
       "ES"
     ],
-    "averageUserRating": 0,
-    "userRatingCount": 0,
+    "averageUserRating": 5,
+    "userRatingCount": 1,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "74621952"
   },
   "snapinbox": {
     "appId": "6805618705",
     "trackName": "SnapInbox: Guarda y Actúa",
     "trackViewUrl": "https://apps.apple.com/es/app/snapinbox-guarda-y-act%C3%BAa/id6805618705",
-    "version": "1.1.1",
-    "releaseNotes": "Los temas se actualizan en cuanto los aplicas. Halloween se abre en modo oscuro y muestra mejor el arte del evento en los detalles del tema y en la pantalla de inicio.",
-    "currentVersionReleaseDate": "2026-10-03",
+    "version": "1.1.5",
+    "releaseNotes": "SnapInbox ofrece ahora 15 días de acceso Premium completo desde el primer lanzamiento, sin suscripción ni cobro automático. Los usuarios gratuitos actuales reciben una única transición de 15 días después de actualizar. Puedes comprar Lifetime en cualquier momento; es la única compra disponible. Los antiguos suscriptores conservan el acceso durante su periodo pagado. Al terminar, podrás exportar o borrar tus datos locales.",
+    "currentVersionReleaseDate": "2026-11-29T16:51:10Z",
     "minimumOsVersion": "17.0",
     "formattedPrice": "Gratis",
     "languages": [
@@ -970,9 +1100,55 @@
     "averageUserRating": 0,
     "userRatingCount": 0,
     "developer": "Lester Romero Bernardo",
-    "syncedAt": "2026-10-12T04:46:49.000Z",
+    "syncedAt": "2026-12-01T21:12:57.635Z",
     "reviews": [],
     "reviewsAvailable": true,
-    "reviewsSyncStatus": "complete"
+    "reviewsSyncStatus": "complete",
+    "buildNumber": null,
+    "fileSizeBytes": "43299840"
+  },
+  "culmina": {
+    "appId": "6809165529",
+    "trackName": "Culmina: Gestor de proyectos",
+    "trackViewUrl": "https://apps.apple.com/es/app/culmina-gestor-de-proyectos/id6809165529",
+    "version": "1.1.1",
+    "buildNumber": null,
+    "releaseNotes": "• Nuevo Onboarding guiado e interactivo: descubre la metodología de cierre de tareas y proyectos desde el primer instante.\n• Acceso rápido a Proyectos: botón destacado en la barra de navegación para saltar directamente a tus iniciativas activas.\n• Sincronización instantánea de tu foto de perfil en el encabezado de la app.\n• Botón «Nuevo» optimizado y alineado en la vista Hoy para capturar trabajo al instante.\n• Acceso completo de cortesía durante 15 días desde la primera apertura y opción de compra vitalicia de pago único.\n• Mejoras visuales y de rendimiento en iOS 18.",
+    "currentVersionReleaseDate": "2026-11-28T18:10:45Z",
+    "minimumOsVersion": "26.0",
+    "formattedPrice": "Gratis",
+    "developer": "Lester Romero Bernardo",
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "fileSizeBytes": "28147712",
+    "averageUserRating": 0,
+    "userRatingCount": 0,
+    "syncedAt": "2026-12-01T21:12:57.635Z",
+    "reviews": [],
+    "reviewsAvailable": false
+  },
+  "vitalsbud": {
+    "appId": "6809153004",
+    "trackName": "VitalsBud: Mascotas y salud",
+    "trackViewUrl": "https://apps.apple.com/es/app/vitalsbud-mascotas-y-salud/id6809153004",
+    "version": "1.1.1",
+    "buildNumber": null,
+    "releaseNotes": "Organiza mejor la rutina diaria de tu mascota con el nuevo panel de cuidados. Consulta qué toca, registra las tareas completadas y cambia de mascota desde un mismo lugar. La gestión diaria de medicación facilita revisar los planes y el historial de dosis; los nuevos indicadores de salud te ayudan a seguir su evolución y preparar la próxima visita veterinaria. Durante las últimas 24 horas del acceso Plus incluido, puedes enviar comentarios privados por correo y recibir una ampliación única de 15 días. Se aceptan tanto sugerencias como problemas, y puedes obtener la ampliación una sola vez.",
+    "currentVersionReleaseDate": "2026-11-25T05:20:49Z",
+    "minimumOsVersion": "26.2",
+    "formattedPrice": "Gratis",
+    "developer": "Lester Romero Bernardo",
+    "languages": [
+      "EN",
+      "ES"
+    ],
+    "fileSizeBytes": "61710336",
+    "averageUserRating": 5,
+    "userRatingCount": 1,
+    "syncedAt": "2026-12-01T21:12:57.635Z",
+    "reviews": [],
+    "reviewsAvailable": false
   }
 }

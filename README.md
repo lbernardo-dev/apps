@@ -52,8 +52,8 @@ Usa `NEXT_PUBLIC_BASE_PATH=/apps` si publicas como GitHub Pages de proyecto en `
 1. Crea un proyecto en Supabase.
 2. Ejecuta `supabase/schema.sql` en el SQL editor.
 3. Crea usuarios en Supabase Auth.
-4. El primer usuario Auth genera automaticamente un perfil `admin`; los siguientes usuarios se crean como `editor`.
-5. Un admin puede cambiar roles en `profiles` si necesita promover o degradar usuarios.
+4. Las cuentas nuevas se crean con el rol `viewer`, sin permisos para editar contenido. Promueve de forma explícita al primer administrador desde el SQL Editor de Supabase usando el UUID verificado de su usuario: `update public.profiles set role = 'admin' where id = '<UUID_DEL_ADMIN>';`.
+5. Un admin puede promover usuarios de confianza a `editor` o `admin`. Revisa los roles existentes antes de habilitar registros públicos. En instalaciones existentes aplica también la migración `20261201220000_restrict_new_user_roles.sql`.
 6. Configura las variables publicas `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
 
 No uses la service role key en el frontend. La escritura administrativa se protege con Auth + RLS.

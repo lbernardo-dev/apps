@@ -87,7 +87,7 @@ export default async function LocalizedCaseDetailPageEN({ params }: PageProps) {
               "@type": "ListItem",
               position: 2,
               name: "Apps",
-              item: absoluteUrl("/en/apps/")
+              item: absoluteUrl("/en/products/")
             },
             {
               "@type": "ListItem",

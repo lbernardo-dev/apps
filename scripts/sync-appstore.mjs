@@ -6,8 +6,8 @@ dotenv.config({ path: ".env.local" });
 dotenv.config();
 
 const apps = [
-  { key: "vitalspath", id: "6760143192", country: "es", sourceLocale: "es", locales: ["es", "en"], knownBuild: "222202608291" },
-  { key: "reps", id: "6775801149", country: "es", sourceLocale: "es", locales: ["es", "en"], knownBuild: "107202608261" },
+  { key: "vitalspath", id: "6760143192", country: "es", sourceLocale: "es", locales: ["es", "en"] },
+  { key: "reps", id: "6775801149", country: "es", sourceLocale: "es", locales: ["es", "en"] },
   { key: "shield", id: "6790398619", country: "es", sourceLocale: "es", locales: ["es", "en"] },
   { key: "upledger", id: "6797293742", country: "es", sourceLocale: "es", locales: ["es", "en"] },
   { key: "schoolsnap", id: "6805556628", country: "es", sourceLocale: "es", locales: ["es", "en"] },

@@ -6,7 +6,7 @@ create extension if not exists pgcrypto;
 create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   email text,
-  role text not null default 'editor' check (role in ('admin', 'editor')),
+  role text not null default 'viewer' check (role in ('admin', 'editor', 'viewer')),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
@@ -299,16 +299,9 @@ language plpgsql
 security definer
 set search_path = public
 as $$
-declare
-  selected_role text;
 begin
-  select case
-    when not exists (select 1 from public.profiles) then 'admin'
-    else 'editor'
-  end into selected_role;
-
   insert into public.profiles (id, email, role)
-  values (new.id, new.email, selected_role)
+  values (new.id, new.email, 'viewer')
   on conflict (id) do update
     set email = excluded.email,
         updated_at = now();

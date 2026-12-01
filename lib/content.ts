@@ -14,6 +14,7 @@ import appStoreSnapshot from "@/lib/generated/appstore-data.json";
 import { changelogFromRows, changelogFromSnapshot } from "@/lib/changelog";
 import { reviewsForLocale } from "@/lib/reviews";
 import { enrichKnownProduct } from "@/lib/product-enrichment";
+import { applyCurrentStoreOffer } from "@/lib/current-store-offers";
 import { kinseraApp } from "./kinsera-content";
 import { snapInboxApp } from "./snapinbox-content";
 import { schoolSnapApp } from "./schoolsnap-content";
@@ -798,7 +799,7 @@ export const apps: AppItem[] = [
       { kind: "feedback", label: "Enviar una consulta", label_en: "Contact support", url: "mailto:romerodev.app@gmail.com?subject=BuzzWatch%20support", isExternal: true },
       { kind: "privacy", label: "Política de privacidad", label_en: "Privacy policy", url: absoluteUrl("/es/casos/buzzwatch/privacidad/"), isExternal: true },
       { kind: "terms", label: "Términos y condiciones", label_en: "Terms and conditions", url: absoluteUrl("/es/casos/buzzwatch/terminos/"), isExternal: true },
-      { kind: "subscriptions", label: "Planes y suscripciones", label_en: "Plans and subscriptions", url: absoluteUrl("/es/casos/buzzwatch/suscripciones/"), isExternal: true }
+      { kind: "subscriptions", label: "Precio y compra Lifetime", label_en: "Lifetime price and purchase", url: absoluteUrl("/es/casos/buzzwatch/suscripciones/"), isExternal: true }
     ]
   }
 ];
@@ -1297,7 +1298,7 @@ export async function getApps(): Promise<AppItem[]> {
     }
   }
 
-  const normalized = merged.map(applyAppStoreSnapshot).map(enrichKnownProduct);
+  const normalized = merged.map(applyAppStoreSnapshot).map(enrichKnownProduct).map(applyCurrentStoreOffer);
   const curatedBuzzWatch = apps.find((app) => app.slug === "buzzwatch");
   return normalized.map((app) => {
     if (app.slug !== "buzzwatch" || !curatedBuzzWatch) return app;

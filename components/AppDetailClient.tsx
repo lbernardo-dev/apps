@@ -211,7 +211,7 @@ export function AppDetailClient({ app }: { app: AppItem }) {
                 className="flex gap-6 overflow-x-auto pb-10 pt-2 snap-x scrollbar-thin scroll-smooth px-1"
                 style={{ scrollPaddingLeft: "16px" }}
               >
-                {galleryShots.map((shot) => {
+                {galleryShots.map((shot, index) => {
                   const path = getScreenshotPath(shot);
                   const getScreenshotLabel = (s: string) => {
                     if (s === "__product-preview__") return locale === "es" ? "Vista disponible" : "Available preview";
@@ -227,7 +227,7 @@ export function AppDetailClient({ app }: { app: AppItem }) {
                           <Image src={path} alt={`${app.name} - ${label}`} fill unoptimized className="object-cover" />
                         </div>
                       ) : (
-                        <PhoneMockup screenshotSrc={path} alt={`${app.name} - ${label}`} priority compact={false} appPlaceholder={!path ? { name: app.name, category: app.category, tagline: label, firstIconText: "Vista", secondIconText: "Detalle App" } : undefined} />
+                        <PhoneMockup screenshotSrc={path} alt={`${app.name} - ${label}`} priority={index === 0} compact={false} appPlaceholder={!path ? { name: app.name, category: app.category, tagline: label, firstIconText: "Vista", secondIconText: "Detalle App" } : undefined} />
                       )}
                       <span className="mt-4 block text-[11px] font-bold uppercase tracking-wider text-white/60">
                         {label}
@@ -523,7 +523,7 @@ export function AppDetailClient({ app }: { app: AppItem }) {
         </section>
       ) : null}
 
-      <AppFeatureComparison app={app} />
+      {!(["snapinbox", "renuvia", "kinsera", "culmina"].includes(app.slug) && app.pricing?.some((plan) => plan.price === "Precio en App Store" && plan.cadence === "pago único")) ? <AppFeatureComparison app={app} /> : null}
       <AppPricing app={app} />
 
       {(app.slug === "renuvia" || app.slug === "vitalspath") && (

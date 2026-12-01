@@ -43,13 +43,13 @@ export function AppPricing({ app }: { app: AppItem }) {
           <p className="mt-5 text-base leading-7 text-graphite">
             {app.slug === "buzzwatch"
               ? (isEs
-                ? "Los nuevos usuarios reciben 15 días de Premium. Las cuentas existentes cubiertas por la transición reciben 30 días completos y 30 días adicionales en solo lectura. La prueba no activa una suscripción ni inicia cargos. Los precios aprobados para España son 2,99 € al mes y 29,99 € al año; Apple mostrará el precio aplicable antes de cualquier compra."
-                : "New users receive 15 days of Premium. Existing accounts covered by the transition receive 30 days of full access and 30 additional days in read-only mode. The trial does not start a subscription or charge. Approved Spain prices are €2.99 per month and €29.99 per year; Apple shows the applicable price before any purchase.")
-              : (isEs ? "La compra y la renovación se gestionan de forma segura mediante Apple. Los precios finales siempre son los mostrados en App Store para tu territorio." : "Purchases and renewals are securely managed by Apple. Final prices are always those shown by the App Store in your territory.")}
+                ? "Los nuevos usuarios reciben 15 días de Premium sin cobro automático. Después se ofrecerá una compra única; Apple mostrará el precio aplicable antes de confirmar."
+                : "New users receive 15 days of Premium without an automatic charge. A one-time purchase will be offered afterwards; Apple will show the applicable price before confirmation.")
+              : (isEs ? "Apple gestiona las compras y muestra el precio y las condiciones finales para tu territorio antes de confirmar." : "Apple manages purchases and shows the final price and terms for your territory before confirmation.")}
           </p>
         </div>
 
-        <div className={`mx-auto mt-12 grid max-w-6xl gap-5 ${app.pricing.length >= 4 ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"}`}>
+        <div className={`mx-auto mt-12 grid max-w-6xl gap-5 ${app.pricing.length === 1 ? "max-w-md" : app.pricing.length >= 4 ? "md:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-3"}`}>
           {app.pricing.map((plan) => (
             <article className={`relative flex flex-col items-center text-center rounded-3xl border p-6 transition duration-300 hover:-translate-y-1 ${plan.featured ? "border-brand-blue bg-brand-blue text-white shadow-[0_24px_70px_rgba(59,130,246,.25)]" : "border-line bg-themed-card shadow-card"}`} key={plan.name}>
               {plan.badge ? <span className={`mb-5 rounded-full px-3 py-1 text-[10px] font-black uppercase tracking-wider ${plan.featured ? "bg-white/15 text-white" : "bg-brand-blue/10 text-brand-blue"}`}>{!isEs && plan.badge_en ? plan.badge_en : plan.badge}</span> : null}

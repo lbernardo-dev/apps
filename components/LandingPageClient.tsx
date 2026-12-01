@@ -107,7 +107,7 @@ export function LandingPageClient({ initialSections = {}, initialFeaturedApps = 
     product: es ? {
       eyebrow: "Apps iOS nativas · Software en App Store",
       hero: "Apps iOS para problemas reales. Diseñadas para evolucionar.",
-      subhero: "Diez productos nativos para salud, privacidad, productividad y finanzas, creados y mantenidos de principio a fin.",
+      subhero: "Apps nativas para cuidar tu salud, proteger tu privacidad y organizar lo que importa. Productos creados y mantenidos de principio a fin.",
       primary: "Explorar las apps",
       primaryHref: "#productos",
       secondary: "¿Necesitas un producto propio?",
@@ -116,7 +116,7 @@ export function LandingPageClient({ initialSections = {}, initialFeaturedApps = 
     } : {
       eyebrow: "Native iOS apps · Software on the App Store",
       hero: "iOS apps for real problems. Built to keep evolving.",
-      subhero: "Ten native products across health, privacy, productivity and finance, designed and maintained end to end.",
+      subhero: "Native apps for health, privacy and the things you want to get done. Designed and maintained end to end.",
       primary: "Explore the apps",
       primaryHref: "#productos",
       secondary: "Building your own product?",
@@ -315,7 +315,11 @@ export function LandingPageClient({ initialSections = {}, initialFeaturedApps = 
       <section id="productos" className="section overflow-hidden bg-themed-white">
         <div className="container">
           <SectionHeading label={copy.workLabel} title={copy.workTitle} body={copy.workBody} />
-          <div className="mt-14 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-6">
+            <p className="text-sm leading-6 text-graphite">{es ? "Explora aplicaciones para la vida diaria, diseñadas para el ecosistema Apple." : "Explore apps for everyday life, designed for the Apple ecosystem."}</p>
+            <Link href={getStaticPath("products", locale)} className="inline-flex min-h-11 items-center rounded-full border border-line bg-themed-card px-5 text-sm font-bold text-ink transition hover:border-brand-blue hover:text-brand-blue">{es ? "Ver todo el catálogo" : "Browse the full catalog"}</Link>
+          </div>
+          <div className="mt-10 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
             {apps.filter(a => a.status === "published").map((app) => <ProductFeature app={app} es={es} key={app.slug} />)}
             {apps.filter(a => a.status === "in_review" || a.status === "testing" || a.status === "development" || a.status === "coming_soon").map((app) => <ComingSoonCard app={app} es={es} key={app.slug} />)}
           </div>
@@ -577,7 +581,11 @@ function ProductFeature({ app, es }: { app: AppItem; es: boolean }) {
         style={gradientStyle}
       >
         {/* Cascade Container */}
-        <div className="relative w-full h-full max-w-[360px] sm:max-w-[420px] flex items-center justify-center">
+        {screenshots.length === 0 ? (
+          <div className="relative size-32 overflow-hidden rounded-[2rem] border border-white/25 shadow-2xl sm:size-40">
+            <Image src={getAssetPath(visualFallback)} alt="" fill unoptimized className="object-cover" />
+          </div>
+        ) : <div className="relative w-full h-full max-w-[360px] sm:max-w-[420px] flex items-center justify-center">
           
           {/* Left Phone (Dashboard / Progress Summary) */}
           <div 
@@ -633,7 +641,7 @@ function ProductFeature({ app, es }: { app: AppItem; es: boolean }) {
             <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-1/3 h-[2px] sm:h-[2.5px] rounded-full bg-white/30 z-20" />
           </div>
 
-        </div>
+        </div>}
 
         {/* Bottom Glass Overlay */}
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-5 pt-12 flex items-center gap-3.5 z-20">
@@ -681,7 +689,7 @@ function ProductFeature({ app, es }: { app: AppItem; es: boolean }) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                {app.primaryCtaLabel_en && !es ? app.primaryCtaLabel_en : app.primaryCtaLabel}
+                {app.appStoreUrl ? (es ? "Descargar en App Store" : "Download on the App Store") : (app.primaryCtaLabel_en && !es ? app.primaryCtaLabel_en : app.primaryCtaLabel)}
                 <ExternalLink size={13} strokeWidth={2.5} />
               </a>
             ) : (
@@ -887,7 +895,7 @@ function AppVideoShowcase({ apps, es, rotationMs, showBadges }: { apps: AppItem[
                 <div className="absolute inset-24 flex items-center justify-center">
                   <video
                     ref={(el) => { videoRefs.current[i] = el; }}
-                    src={isVisible ? getAssetPath(app.videoUrl) : undefined}
+                    src={isVisible && isActive ? getAssetPath(app.videoUrl) : undefined}
                     poster={poster ? getAssetPath(poster) : undefined}
                     loop
                     muted

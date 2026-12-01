@@ -182,7 +182,7 @@ export const culminaApp: AppItem = {
   proFeatures: ["Iniciativas ilimitadas", "Filtros por estado", "Selección manual de temas de temporada"],
   proFeatures_en: ["Unlimited initiatives", "Status filters", "Manual seasonal theme selection"],
   faq: [
-    { question: "¿Cuándo estará disponible Culmina?", question_en: "When will Culmina be available?", answer: "El build actualizado de Culmina 1.0.0 está preparado en App Store Connect para una nueva presentación a revisión. La app estará disponible cuando Apple apruebe la versión.", answer_en: "The updated Culmina 1.0.0 build is prepared in App Store Connect for a new review submission. The app will be available when Apple approves the version." },
+    { question: "¿Dónde puedo descargar Culmina?", question_en: "Where can I download Culmina?", answer: "Culmina está disponible en el App Store. Consulta la ficha de Apple para conocer la disponibilidad y los requisitos de tu dispositivo.", answer_en: "Culmina is available on the App Store. Check Apple's listing for availability and device requirements." },
     { question: "¿Dónde se guardan los datos?", question_en: "Where is data stored?", answer: "La versión actual usa persistencia local. La colaboración y sincronización remota son trabajo posterior y no deben darse por disponibles.", answer_en: "The current version uses local persistence. Remote collaboration and sync are future work and should not be assumed available." }
   ],
   legal: {
